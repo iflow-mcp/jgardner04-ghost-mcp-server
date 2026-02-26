@@ -1,5 +1,5 @@
 {
-  "name": "@jgardner04/ghost-mcp-server",
+  "name": "@iflow-mcp/jgardner04-ghost-mcp-server",
   "version": "1.0.0",
   "description": "A Model Context Protocol (MCP) server for interacting with Ghost CMS via the Admin API",
   "author": "Jonathan Gardner",
@@ -10,8 +10,7 @@
     "./mcp": "./src/mcp_server.js"
   },
   "bin": {
-    "ghost-mcp-server": "./src/mcp_server.js",
-    "ghost-mcp": "./src/mcp_server.js"
+    "iflow-mcp-jgardner04-ghost-mcp-server": "./src/mcp_server.js"
   },
   "files": [
     "src",
